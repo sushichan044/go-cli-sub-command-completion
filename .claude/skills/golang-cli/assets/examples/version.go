@@ -1,0 +1,1 @@
+/Users/sushichan044/workspace/github.com/sushichan044/go-cli-sub-command-completion/.agents/skills/golang-cli/assets/examples/version.go
