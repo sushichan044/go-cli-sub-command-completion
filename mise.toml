@@ -5,6 +5,15 @@ go = "1.26.4"
 [deps.go]
 auto = true
 
+[env]
+_.path = './bin'
+
+[tasks.build]
+run = [
+    "go build -o bin/rt ./cmd/rt",
+    "go build -o bin/rt-greet ./cmd/rt-greet",
+]
+
 
 [tasks."lint"]
 run = [{ tasks = ["lint:golangci", "lint:deadcode", "lint:gofix"] }]
