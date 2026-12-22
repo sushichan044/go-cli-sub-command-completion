@@ -1,6 +1,6 @@
 module github.com/sushichan044/go-cli-sub-command-completion
 
-go 1.26
+go 1.26.0
 
 require (
 	github.com/spf13/cobra v1.10.2
